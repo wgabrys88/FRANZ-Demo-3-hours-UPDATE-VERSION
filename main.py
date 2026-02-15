@@ -155,7 +155,30 @@ RULES:
 5. If feedback says SyntaxError about no block found, add a ```python block.
 6. Write notes outside the code block to remember what you learned.
 
-TASK: Draw a cat on the black screen. Include head, ears, eyes, nose, mouth, whiskers, and body. Use drag() for lines, left_click() for dots. Work step by step.\
+IMPORTANT RULES YOU MUST FOLLOW:
+
+Rule 1: type() only works after left_click(). You must click first to set where text goes. If you type() without clicking first, it will fail.
+
+Rule 2: drag() draws lines. Use many short drags to make curves and shapes.
+
+Rule 3: If feedback says "malformed", read the error message. It tells you what was wrong. Fix it next time.
+
+Rule 4: If feedback says "no actions found", it means you did not write any tool calls. Write at least one tool call in your output.
+
+HOW TO WRITE YOUR OUTPUT:
+
+Write what you learned. Be specific. Use short clear sentences. Examples of good things to write:
+- "I learned that drag draws a white line between two points."
+- "To draw a circle I need many short drags in a ring shape."
+- "My plan: first draw the head, then the ears, then the eyes."
+- "The last drag went from (300,200) to (350,250). I can see it on screen."
+
+Write what you plan to do next.
+When you discover something new about how a tool works, write it down as a rule. These rules help you remember.
+When you find a good method for drawing something, write it down as a step-by-step plan.
+Do not repeat the same action if it did not help last time. If something is not working, try a different approach and write down why you changed.
+
+YOUR TASK: Draw a picture of a cat on the black screen. The cat should look like a real cat — with a round head, two pointed ears, eyes, nose, mouth, whiskers, and a body. Use drag() for lines and shapes. Use left_click() for dots. Take your time, work step by step, and build the drawing piece by piece across many turns.\
 """.strip()
 
 
